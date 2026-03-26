@@ -40,10 +40,9 @@ export default function Dashboard() {
 
   return (
     <div className="animate-fade-in">
-      <header className="header">
+      <header className="header" style={{ justifyContent: 'center' }}>
         <div>
-          <h1 className="greeting">As-salamu alaykum</h1>
-          <p className="date">{getHijriDate()}</p>
+          <h1 className="greeting">Find Your Path</h1>
         </div>
       </header>
 

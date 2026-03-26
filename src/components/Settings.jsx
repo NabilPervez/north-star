@@ -65,21 +65,32 @@ export default function Settings() {
 
       <div className="settings-card" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center' }}>
         <h3 style={{ marginBottom: '8px' }}>Support the Developer</h3>
-        <p className="settings-desc" style={{ marginBottom: '16px' }}>North Star is a free Sadaqah Jariyah project. If it has benefited you, consider supporting the continued development.</p>
+        <p className="settings-desc" style={{ marginBottom: '16px' }}>North Star is a free project. If it has benefited you, consider supporting the continued development.</p>
         <a 
-          href="https://ko-fi.com/developer" 
+          href="https://buy.stripe.com/cNi9AU8TD3IQgiW5Sa6EU01" 
           target="_blank" 
           rel="noreferrer"
           className="support-btn"
+          style={{ width: '100%', maxWidth: '250px', marginBottom: '12px' }}
         >
           <ExternalLink size={18} />
-          <span>Buy me a Coffee</span>
+          <span>Donate</span>
+        </a>
+        <a 
+          href="http://nabilpervez.com/" 
+          target="_blank" 
+          rel="noreferrer"
+          className="support-btn"
+          style={{ width: '100%', maxWidth: '250px', backgroundColor: 'var(--surface)', border: '1px solid var(--border)' }}
+        >
+          <ExternalLink size={18} />
+          <span>Who Is The Developer</span>
         </a>
       </div>
       
       <div style={{ textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.75rem', marginTop: '32px' }}>
         <p>North Star PWA Hub v1.0</p>
-        <p>Built with ❤️</p>
+        <p>Built by <a href="https://nabilpervezconsulting.com/" target="_blank" rel="noreferrer" style={{ color: 'var(--primary)', textDecoration: 'underline' }}>Nabil Pervez Consulting (NPC)</a></p>
       </div>
     </div>
   );
