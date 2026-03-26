@@ -12,12 +12,12 @@ export default function Onboarding({ onFinish }) {
     },
     {
       title: "100% Private",
-      desc: "No accounts, no tracking. Your data stays strictly on your device as a Sadaqah Jariyah.",
+      desc: "No accounts, no tracking. Your data stays strictly on your device.",
       icon: <ShieldCheck size={120} strokeWidth={1.5} />
     },
     {
       title: "Install for Best Experience",
-      desc: "Add North Star to your home screen for instant access to the entire suite of 9 tools offline.",
+      desc: "Add North Star to your home screen for instant access to the entire suite of tools.",
       icon: <Download size={120} strokeWidth={1.5} />
     }
   ];
@@ -32,8 +32,8 @@ export default function Onboarding({ onFinish }) {
 
   return (
     <div className="onboarding-overlay">
-      <div 
-        key={slide} 
+      <div
+        key={slide}
         className="onboarding-slide"
       >
         <div className="onboarding-icon">
@@ -41,15 +41,15 @@ export default function Onboarding({ onFinish }) {
         </div>
         <h1 className="onboarding-title">{slides[slide].title}</h1>
         <p className="onboarding-desc">{slides[slide].desc}</p>
-        
+
         <button onClick={handleNext} className="btn-primary">
           {slide === slides.length - 1 ? "Enter North Star" : "Continue"}
         </button>
 
         <div className="dots-container">
           {slides.map((_, i) => (
-            <div 
-              key={i} 
+            <div
+              key={i}
               className={`dot ${i === slide ? 'active' : ''}`}
             />
           ))}
