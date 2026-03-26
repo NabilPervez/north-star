@@ -81,10 +81,30 @@ export default function Settings() {
           target="_blank" 
           rel="noreferrer"
           className="support-btn"
-          style={{ width: '100%', maxWidth: '250px', backgroundColor: 'var(--surface)', border: '1px solid var(--border)' }}
+          style={{ width: '100%', maxWidth: '250px', marginBottom: '12px' }}
         >
           <ExternalLink size={18} />
           <span>Who Is The Developer</span>
+        </a>
+        <a 
+          href="https://nabilpervezconsulting.com/" 
+          target="_blank" 
+          rel="noreferrer"
+          className="support-btn"
+          style={{ width: '100%', maxWidth: '250px', marginBottom: '12px' }}
+        >
+          <ExternalLink size={18} />
+          <span>Get Consulting</span>
+        </a>
+        <a 
+          href="https://nabilpervezconsulting.com/offer" 
+          target="_blank" 
+          rel="noreferrer"
+          className="support-btn"
+          style={{ width: '100%', maxWidth: '250px', marginBottom: '12px' }}
+        >
+          <ExternalLink size={18} />
+          <span>Get A Logo + Website</span>
         </a>
       </div>
       

@@ -28,11 +28,7 @@ export default function Dashboard() {
     if (favorites.includes(appId)) {
       newFavs = favorites.filter(id => id !== appId);
     } else {
-      if (favorites.length >= 3) {
-        newFavs = [...favorites.slice(1), appId]; // max 3, remove oldest
-      } else {
-        newFavs = [...favorites, appId];
-      }
+      newFavs = [...favorites, appId];
     }
     setFavorites(newFavs);
     localStorage.setItem('ns_favorites', JSON.stringify(newFavs));
